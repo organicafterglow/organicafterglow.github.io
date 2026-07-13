@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我 | 张老师</title>
+  <meta name="description" content="个人介绍 - 教学科研与生活">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ====== 导航栏 ====== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">Z</span>
+        <span>张老师</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="blog.html">博客</a>
+        <a href="about.html" class="active">关于我</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">
+          <span class="moon-icon">🌙</span>
+          <span class="sun-icon">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== 关于我 ====== -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- 左侧：个人信息卡片 -->
+        <div class="about-sidebar">
+          <div class="about-card">
+            <div class="about-avatar">张</div>
+            <h2 class="about-name">张老师</h2>
+            <p class="about-title">高校教师 · 科研工作者</p>
+            <div class="about-contact">
+              <div class="about-contact-item">
+                <span>🏫</span>
+                <span>淮阴工学院 · 电子信息工程学院</span>
+              </div>
+              <div class="about-contact-item">
+                <span>📚</span>
+                <span>半导体物理与器件</span>
+              </div>
+              <div class="about-contact-item">
+                <span>🔬</span>
+                <span>有机光电材料 / 水质预测</span>
+              </div>
+              <div class="about-contact-item">
+                <span>✉️</span>
+                <span>your-email@example.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：详细内容 -->
+        <div class="about-content">
+
+          <h2>👋 个人简介</h2>
+          <p>
+            我是淮阴工学院电子信息工程学院的一名教师，主讲半导体物理与器件课程。
+            多年来，我致力于教学与科研工作，在有机光电材料、有机室温磷光及水质预测等领域
+            开展研究，同时积极参与专业建设与学生培养工作。
+          </p>
+          <p>
+            教学之余，我热爱学术写作，目前正撰写凹凸棒石综述论文。我也积极指导学生参加
+            学科竞赛，陪伴年轻学子在学术道路上成长。工作之外，我注重家庭与生活的平衡，
+            保持对世界的好奇心与探索欲。
+          </p>
+
+          <h2>🎓 教育背景</h2>
+          <p>以下为我的求学经历（请根据实际情况修改）：</p>
+          <ul>
+            <li>博士学位 · 某大学 · 材料科学与工程</li>
+            <li>硕士学位 · 某大学 · 电子信息工程</li>
+            <li>学士学位 · 某大学 · 电子科学与技术</li>
+          </ul>
+
+          <h2>💼 工作经历</h2>
+          <p>以下为我的工作经历（请根据实际情况修改）：</p>
+          <ul>
+            <li>淮阴工学院 · 电子信息工程学院 · 教师</li>
+            <li>主讲课程：半导体物理与器件、相关专业课程</li>
+            <li>参与电子信息工程专业认证工作（2024-2025周期）</li>
+            <li>担任答辩秘书，负责毕业生答辩评阅工作</li>
+          </ul>
+
+          <h2>🔬 研究方向</h2>
+          <p>我的研究工作主要围绕以下几个方向展开：</p>
+
+          <h3>1. 有机光电材料</h3>
+          <p>
+            研究有机发光二极管（OLED）和有机太阳能电池中的关键材料与器件物理问题，
+            探索提高器件效率与稳定性的新途径。
+          </p>
+
+          <h3>2. 有机室温磷光（ORTP）</h3>
+          <p>
+            关注有机室温磷光和有机长余辉材料的设计、合成与应用，
+            研究磷光发射机理与材料性能优化策略。
+          </p>
+
+          <h3>3. 水质预测与荧光探针</h3>
+          <p>
+            结合荧光探针技术与机器学习方法，构建水质预测模型。
+            使用 BODIPY 探针收集水样光谱数据，通过 BPNN、PCA、PLS 等算法
+            实现水质参数的快速预测。
+          </p>
+
+          <h3>4. 凹凸棒石材料</h3>
+          <p>
+            撰写凹凸棒石综述论文，系统梳理凹凸棒石的性质、应用及研究进展。
+          </p>
+
+          <h2>🛠 研究技能</h2>
+          <div class="skill-tags">
+            <span class="skill-tag">半导体物理</span>
+            <span class="skill-tag">有机光电材料</span>
+            <span class="skill-tag">OLED器件</span>
+            <span class="skill-tag">荧光探针</span>
+            <span class="skill-tag">光谱分析</span>
+            <span class="skill-tag">机器学习</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">BPNN / PCA / PLS</span>
+            <span class="skill-tag">学术论文写作</span>
+            <span class="skill-tag">DSC / TGA 分析</span>
+          </div>
+
+          <h2>👨‍🏫 教学与指导</h2>
+          <ul>
+            <li>主讲《半导体物理与器件》（Neamen 第4版教材）</li>
+            <li>授课班级：电科 Z2231-2232</li>
+            <li>指导学生参加江苏省大学生计算设计大赛</li>
+            <li>指导学生参加数学建模大赛</li>
+            <li>参与电子信息工程专业认证工作</li>
+          </ul>
+
+          <h2>🌟 个人格言</h2>
+          <blockquote style="border-left: 4px solid var(--primary); padding: 12px 20px; background: var(--bg-hover); border-radius: 0 8px 8px 0; color: var(--text-secondary); margin-top: 12px;">
+            教育不是灌满一桶水，而是点燃一把火。<br>
+            科研不是追逐热点，而是探索真知。
+          </blockquote>
+
+          <h2>📧 联系方式</h2>
+          <ul>
+            <li>邮箱：your-email@example.com（请替换为真实邮箱）</li>
+            <li>办公地点：淮阴工学院 · 电子信息工程学院</li>
+            <li>社交媒体：可添加微信、微博等链接</li>
+          </ul>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 页脚 ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <p>© 2026 张老师. 保留所有权利.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">首页</a>
+          <a href="blog.html">博客</a>
+          <a href="about.html">关于我</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>用 ❤️ 制作 · Powered by HTML & CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

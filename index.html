@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>张老师 | 个人主页</title>
+  <meta name="description" content="个人主页 - 教学、科研与生活分享">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 防止暗色模式闪烁 -->
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ====== 导航栏 ====== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">Z</span>
+        <span>张老师</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">首页</a>
+        <a href="blog.html">博客</a>
+        <a href="about.html">关于我</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">
+          <span class="moon-icon">🌙</span>
+          <span class="sun-icon">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== 首页 Hero 区域 ====== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="hero-greeting">👋 欢迎来到我的个人主页</span>
+          <h1 class="hero-title">你好，我是张老师</h1>
+          <p class="hero-subtitle">高校教师 · 科研工作者 · 终身学习者</p>
+          <p class="hero-description">
+            在这里，你可以了解我的教学工作、研究方向和生活感悟。
+            我热爱教育与科研，致力于在半导体物理与有机光电材料领域探索新知，
+            也乐于分享教学心得和学术思考。
+          </p>
+          <div class="hero-buttons">
+            <a href="about.html" class="btn btn-primary">了解更多 →</a>
+            <a href="blog.html" class="btn btn-outline">阅读博客</a>
+          </div>
+        </div>
+        <div class="hero-avatar">
+          <!-- 替换为你的头像照片：把照片命名为 avatar.jpg 放到 assets 文件夹 -->
+          <div class="hero-avatar-placeholder">张</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 信息概览 ====== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">我的世界</h2>
+        <p class="section-subtitle">教学、科研与生活的多维面向</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card fade-in">
+          <div class="info-card-icon blue">📚</div>
+          <h3>教学工作</h3>
+          <p>主讲半导体物理与器件等课程，注重理论与实践结合，培养学生的工程思维能力。</p>
+        </div>
+        <div class="info-card fade-in">
+          <div class="info-card-icon red">🔬</div>
+          <h3>科学研究</h3>
+          <p>研究方向涵盖有机光电材料、室温磷光材料及水质预测，持续探索前沿科学问题。</p>
+        </div>
+        <div class="info-card fade-in">
+          <div class="info-card-icon green">👨‍🏫</div>
+          <h3>学生指导</h3>
+          <p>指导学生参加学科竞赛，助力学术成长，陪伴年轻学者走上科研之路。</p>
+        </div>
+        <div class="info-card fade-in">
+          <div class="info-card-icon purple">✍️</div>
+          <h3>学术写作</h3>
+          <p>撰写综述论文与学术文章，在文字中梳理研究脉络，分享学术见解。</p>
+        </div>
+        <div class="info-card fade-in">
+          <div class="info-card-icon amber">🏠</div>
+          <h3>生活感悟</h3>
+          <p>工作之外，热爱生活，记录日常点滴与思考，保持对世界的好奇心。</p>
+        </div>
+        <div class="info-card fade-in">
+          <div class="info-card-icon teal">💡</div>
+          <h3>技术探索</h3>
+          <p>关注人工智能与数据分析在教育科研中的应用，拥抱技术变革。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 最新文章 ====== -->
+  <section class="section" style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">最新文章</h2>
+        <p class="section-subtitle">记录思考与分享</p>
+      </div>
+      <div class="posts-grid" id="recentPosts">
+        <div class="loading">
+          <div class="loading-spinner"></div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="blog.html" class="btn btn-outline">查看全部文章 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 页脚 ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <p>© 2026 张老师. 保留所有权利.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">首页</a>
+          <a href="blog.html">博客</a>
+          <a href="about.html">关于我</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>用 ❤️ 制作 · Powered by HTML & CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

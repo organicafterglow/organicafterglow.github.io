@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文章 | 张老师</title>
+  <meta name="description" content="个人博客文章">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Markdown 渲染库 -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ====== 导航栏 ====== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">Z</span>
+        <span>张老师</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="blog.html">博客</a>
+        <a href="about.html">关于我</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">
+          <span class="moon-icon">🌙</span>
+          <span class="sun-icon">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== 文章内容区 ====== -->
+  <article class="post-detail">
+    <div class="container">
+      <a href="blog.html" class="back-link">← 返回博客列表</a>
+
+      <!-- 文章头部信息 -->
+      <div class="post-detail-header">
+        <div class="post-detail-tags" id="postTags"></div>
+        <h1 class="post-detail-title" id="postTitle">加载中...</h1>
+        <div class="post-detail-meta" id="postMeta"></div>
+      </div>
+
+      <!-- 文章正文（Markdown 渲染区） -->
+      <div class="post-detail-content">
+        <div class="markdown-body" id="postContent">
+          <div class="loading">
+            <div class="loading-spinner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ====== 页脚 ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <p>© 2026 张老师. 保留所有权利.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">首页</a>
+          <a href="blog.html">博客</a>
+          <a href="about.html">关于我</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>用 ❤️ 制作 · Powered by HTML & CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // 文章详情页逻辑
+    document.addEventListener('DOMContentLoaded', function() {
+      renderPostDetail();
+    });
+  </script>
+</body>
+</html>
