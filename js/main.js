@@ -168,7 +168,7 @@ function renderPostDetail() {
 
   if (!post) {
     // 文章不存在
-    document.title = '文章未找到 | 张老师';
+    document.title = '文章未找到 | 观衡nexus';
     titleEl.textContent = '文章未找到';
     metaEl.textContent = '';
     tagsEl.innerHTML = '';
@@ -185,7 +185,7 @@ function renderPostDetail() {
   }
 
   // 更新页面标题
-  document.title = `${post.title} | 张老师`;
+  document.title = `${post.title} | 观衡nexus`;
 
   // 渲染标签
   tagsEl.innerHTML = post.tags.map(tag =>
